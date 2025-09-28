@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url('img/image1.jpg');
+    height: 100vh;
+    
+}
+
+.inscription{
+    background: #142C49;
+    height: 500px;
+    aspect-ratio: 1/1;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+  
+    align-items: center;
+    box-shadow: 2px 4px 8px rgba(255, 255, 255, 0.8);
+
+}
+
+.inscription_container{
+    height: 100vh;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.7);
+     padding: 100px;
+    
+}
+
+input{
+    width: 400px;
+    height: 40px;
+    margin-top: 3rem;
+    border-radius: 10px;
+
+}
+
+.header_btn{
+    width: 100px;
+    cursor: pointer;
+}
+
+.header_btn:hover{
+    background-color: #0082FC;
+    color: white;
+    border: none;
+    transition: 0.5s all;
+}

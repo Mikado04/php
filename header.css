@@ -1,0 +1,58 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+header{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 70px;
+    background-color: #0082FC;
+    width: 100%;         
+    text-align: center;
+}
+
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding-top: 20px;
+}
+
+header ul{
+    
+    list-style: none;
+}
+
+.menu{
+    display: flex;
+}
+
+header a{
+    margin-right: 30px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.defil{
+    display: none;
+    position: absolute;
+    background-color: #0082FC;
+
+}
+
+.defil li{
+    width: 100%;
+    margin-top: 10px;
+}
+
+.sous:hover .defil{
+    display: block;
+    transition: all 0,5s;
+}
